@@ -1,0 +1,24 @@
+{
+  "faqs": [
+    {
+      "id": 1,
+      "question": "What is E-Cell VIPS ?",
+      "answer": "E-Cell VIPS  is the Entrepreneurship Cell of VIPS , a student-driven organization that promotes entrepreneurial spirit, provides exposure, insights, and awareness about entrepreneurship through newsletters, talks, and various events."
+    },
+    {
+      "id": 2,
+      "question": "How can I join E-Cell?",
+      "answer": "You can join E-Cell by participating in our recruitment process which typically happens at the beginning of each semester. Keep an eye on our social media channels and website for announcements about open applications and recruitment events."
+    },
+    {
+      "id": 3,
+      "question": "Do I need a startup idea to be a part of E-Cell?",
+      "answer": "No, you don't need a startup idea to join E-Cell. We welcome students who are curious about entrepreneurship, want to learn, and contribute to the ecosystem. Many of our members discover their passion and ideas through their involvement with the cell."
+    },
+    {
+      "id": 4,
+      "question": "Can first-year students join?",
+      "answer": "Absolutely! We encourage first-year students to join E-Cell. It's a great opportunity to get involved early, learn from seniors, and build a strong foundation in entrepreneurship throughout your college journey."
+    }
+  ]
+}

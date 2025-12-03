@@ -1,0 +1,9 @@
+{
+  "links": [
+    { "name": "About Us", "path": "/about" },
+    { "name": "Our Team", "path": "/team" },
+    { "name": "Gallery", "path": "/gallery" },
+    { "name": "Resources", "path": "/resources" },
+    { "name": "Contact Us", "path": "/contact" }
+  ]
+}

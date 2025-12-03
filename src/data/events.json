@@ -1,0 +1,28 @@
+{
+  "events": [
+    {
+      "id": 1,
+      "title": "Uplift Inauguration",
+      "tag": "TECH",
+      "description": "The Uplift Inauguration marked the launch of E-Cell VIPS-'s initiative to promote social entrepreneurship.",
+      "image": "https://images.pexels.com/photos/1181406/pexels-photo-1181406.jpeg",
+      "date": "2024-01-15"
+    },
+    {
+      "id": 2,
+      "title": "Digital India future labs",
+      "tag": "TECH", 
+      "description": "VIPS  hosted the Digital India Future Labs Launch Event, led by Shri Rajeev Chandrasekhar.",
+      "image": "https://images.pexels.com/photos/2004161/pexels-photo-2004161.jpeg",
+      "date": "2024-02-20"
+    },
+    {
+      "id": 3,
+      "title": "Fork-IT Challenge 2024",
+      "tag": "TECH",
+      "description": "Fork-IT Challenge 2024 was an electrifying 19-hour overnight hackathon held on 15-16th November 2024 at VIPS .",
+      "image": "https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg",
+      "date": "2024-11-15"
+    }
+  ]
+}

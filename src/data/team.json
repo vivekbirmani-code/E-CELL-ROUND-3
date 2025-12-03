@@ -1,0 +1,57 @@
+{
+  "members": [
+    {
+      "id": 1,
+      "name": "Jane Doe",
+      "role": "Core Team — Lead",
+      "track": "Tech",
+      "avatar": "https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg",
+      "socials": {
+        "linkedin": "#",
+        "instagram": "#",
+        "x": "#"
+      },
+      "bio": "Builder at heart, shipping student-led ventures."
+    },
+    {
+      "id": 2,
+      "name": "John Smith", 
+      "role": "Marketing Head",
+      "track": "Marketing",
+      "avatar": "https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg",
+      "socials": {
+        "linkedin": "#",
+        "instagram": "#",
+        "x": "#"
+      },
+      "bio": "Passionate about creating impactful campaigns."
+    },
+    {
+      "id": 3,
+      "name": "Sarah Wilson",
+      "role": "Events Coordinator",
+      "track": "Events",
+      "avatar": "https://images.pexels.com/photos/712513/pexels-photo-712513.jpeg",
+      "socials": {
+        "linkedin": "#",
+        "instagram": "#",
+        "x": "#"
+      },
+      "bio": "Turning ideas into memorable experiences."
+    },
+    {
+      "id": 4,
+      "name": "Mike Johnson",
+      "role": "Tech Lead",
+      "track": "Tech",
+      "avatar": "https://images.pexels.com/photos/1222271/pexels-photo-1222271.jpeg",
+      "socials": {
+        "linkedin": "#",
+        "instagram": "#",
+        "x": "#"
+      },
+      "bio": "Full-stack developer with entrepreneurial vision."
+    }
+  ],
+  "filters": ["All", "Core", "Tech", "Marketing", "Events", "Operations", "Design"]
+}

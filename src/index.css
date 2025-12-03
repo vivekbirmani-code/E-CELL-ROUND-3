@@ -1,0 +1,125 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #0B0F17;
+  color: #ffffff;
+  font-family: 'Inter', system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/5 backdrop-blur-sm border border-white/10 rounded-xl;
+  }
+  
+  .gradient-text {
+    /* use an explicit CSS gradient so Tailwind doesn't need unknown color utilities */
+    background-image: linear-gradient(90deg, #8A2BE2 0%, #00C2FF 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  
+  .gradient-border {
+    position: relative;
+    background: linear-gradient(135deg, rgba(138, 43, 226, 0.2), rgba(0, 194, 255, 0.2));
+    border-radius: 12px;
+    padding: 1px;
+  }
+  
+  .gradient-border::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    padding: 1px;
+    background: linear-gradient(135deg, #8A2BE2, #00C2FF);
+    border-radius: inherit;
+    mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    mask-composite: xor;
+    -webkit-mask-composite: xor;
+  }
+  
+  .btn-primary {
+    /* keep spacing/typography via Tailwind and use explicit gradient + hover effects */
+    @apply px-6 py-3 text-white font-semibold rounded-lg transition-all duration-300;
+    background-image: linear-gradient(90deg, #8A2BE2 0%, #00C2FF 100%);
+  }
+  .btn-primary:hover {
+    box-shadow: 0 12px 30px rgba(138,43,226,0.12);
+    transform: translateZ(0) scale(1.05);
+  }
+  
+  .btn-outline {
+    @apply px-6 py-3 text-white font-semibold rounded-lg transition-all duration-300 relative;
+    border: 1px solid rgba(255,255,255,0.08);
+    background: transparent;
+  }
+  .btn-outline:hover {
+    /* simple gradient fill on hover */
+    background-image: linear-gradient(90deg, #8A2BE2 0%, #00C2FF 100%);
+  }
+  
+  .section-padding {
+    @apply py-16 md:py-24 lg:py-32;
+  }
+  
+  .container-padding {
+    @apply px-4 sm:px-6 lg:px-8;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0B0F17;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #8A2BE2, #00C2FF);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(135deg, #7a26c7, #0099cc);
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Focus styles for accessibility */
+:focus-visible {
+  outline: 2px solid #8A2BE2;
+  outline-offset: 2px;
+}
+
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
